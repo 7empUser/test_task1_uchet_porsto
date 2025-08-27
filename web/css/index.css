@@ -1,0 +1,21 @@
+.index__table {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+}
+
+.index__table-header {
+  grid-column: 1 / 4;
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+}
+
+.index__table p {
+  padding: 5px 5px 5px 10px;
+  margin: 0;
+  border: 1px solid #000;
+}
+
+.index__table p.selected {
+  background-color: #ff0;
+}
